@@ -1,5 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { HeroSection } from './components/HeroSection';
 import { AdminDashboard } from './components/AdminDashboard';
 
@@ -31,6 +32,7 @@ const App: React.FC = () => {
       ) : (
         <HeroSection onAdminClick={handleAdminAccess} />
       )}
+      <Analytics />
     </main>
   );
 };
